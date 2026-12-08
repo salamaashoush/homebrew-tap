@@ -1,26 +1,26 @@
 class Ferridriver < Formula
   desc "Rust-native browser automation, test runner, BDD runner, and MCP server"
   homepage "https://salamaashoush.github.io/ferridriver/"
-  version "0.8.1"
+  version "0.9.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/ferridriver/releases/download/v0.8.1/ferridriver-0.8.1-aarch64-apple-darwin.tar.gz"
-      sha256 "a457967e990665dfe60afa6defb7853054c933c733bfe00c90d9da0150d61daa"
+      url "https://github.com/salamaashoush/ferridriver/releases/download/v0.9.0/ferridriver-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "bf7e49c2b371d366541718a25cfa49ddb4b60aa9f9eafbb1634bf94e8f19096c"
     else
-      url "https://github.com/salamaashoush/ferridriver/releases/download/v0.8.1/ferridriver-0.8.1-x86_64-apple-darwin.tar.gz"
-      sha256 "7d17811d516d4ee193bc9904a374a67966ca51814e548ed93a0308e35587b6d1"
+      url "https://github.com/salamaashoush/ferridriver/releases/download/v0.9.0/ferridriver-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7c38a93b3ce63a4ed91735268a55f4f295efcaf0810b7dd145e4ef311c6b3d73"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/ferridriver/releases/download/v0.8.1/ferridriver-0.8.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8dc101b1163e546bd9a952bb28cd7441f8a15d0e51e34c390ffffab9b6d30e33"
+      url "https://github.com/salamaashoush/ferridriver/releases/download/v0.9.0/ferridriver-0.9.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9ca105b95704c6812c050766c0ff35cb741c4920044acf0e3bed061515176cf2"
     else
-      url "https://github.com/salamaashoush/ferridriver/releases/download/v0.8.1/ferridriver-0.8.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0b3bee7dc177612b23773a37b09efd3588292f3ac3bf474b74c64c3475056fa8"
+      url "https://github.com/salamaashoush/ferridriver/releases/download/v0.9.0/ferridriver-0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "290f3bfe006eb249ce2725c24c38796eca48cb52d2cdb487b0ed090f19911776"
     end
   end
 
