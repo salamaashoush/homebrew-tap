@@ -1,26 +1,26 @@
 class Pactbox < Formula
   desc "Independent Rust Pact 5 compiler, VM, formal verifier, ZK/Midnight toolchain, and Chainweb + EVM node stack"
   homepage "https://github.com/salamaashoush/pactbox"
-  version "0.1.0"
+  version "0.1.1"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/pactbox/releases/download/v0.1.0/pactbox-aarch64-apple-darwin.tar.gz"
-      sha256 "62290fdc400bfdf629da5a806c8498538d4fc6775ee2447591b5f5258d6b4196"
+      url "https://github.com/salamaashoush/pactbox/releases/download/v0.1.1/pactbox-aarch64-apple-darwin.tar.gz"
+      sha256 "6fcb4781f59831b94cb4ce1de8cb4fd21f3d4d8aa7b5062fcb21c77c756b4a5a"
     else
-      url "https://github.com/salamaashoush/pactbox/releases/download/v0.1.0/pactbox-x86_64-apple-darwin.tar.gz"
-      sha256 "e3ca1eec2f2bf29e2d951a7439f61db37e77a75d80634288533059190108330f"
+      url "https://github.com/salamaashoush/pactbox/releases/download/v0.1.1/pactbox-x86_64-apple-darwin.tar.gz"
+      sha256 "798cec9957a92231b61a47ef53f5996ea0ee0eb490ed26f99fd2eec6bafbf844"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/pactbox/releases/download/v0.1.0/pactbox-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2adef35bf37a7a35db5e6f6cf0f34215fbc030a830ce7774fbedf7a777f325a3"
+      url "https://github.com/salamaashoush/pactbox/releases/download/v0.1.1/pactbox-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d646b0f4321edfb706b760bee5dcf4a07c54f2b80718f9755e9e66f2281c37e7"
     else
-      url "https://github.com/salamaashoush/pactbox/releases/download/v0.1.0/pactbox-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "95277e5c4bc23b6638f487564ace052aaba2cf3f6c83ce06f60a7d03ad99c982"
+      url "https://github.com/salamaashoush/pactbox/releases/download/v0.1.1/pactbox-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e88c67a5deb3ae3ae52be78b30b03b47e10fa24702d27a8da285c7daae754f28"
     end
   end
 
