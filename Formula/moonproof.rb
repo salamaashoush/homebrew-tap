@@ -1,26 +1,26 @@
 class Moonproof < Formula
   desc "Native Rust developer framework, simulator, privacy auditor, profiler, LSP, and MCP server for Midnight"
   homepage "https://github.com/salamaashoush/moonproof"
-  version "0.3.0"
+  version "0.3.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/moonproof/releases/download/v0.3.0/moonproof-aarch64-apple-darwin.tar.xz"
-      sha256 "ae45dee5a264bf738ba536a4db4c0e4e010e2b17168a1da7ce791597158b5abc"
+      url "https://github.com/salamaashoush/moonproof/releases/download/v0.3.1/moonproof-aarch64-apple-darwin.tar.xz"
+      sha256 "9c170b1f8b0384142fe2df3fbaa43436be498c091b6b330742dedfd13e5cafd1"
     else
-      url "https://github.com/salamaashoush/moonproof/releases/download/v0.3.0/moonproof-x86_64-apple-darwin.tar.xz"
-      sha256 "ddca0401b6c96aea0b5a05b0af1c3ef39718e188f0f346d4ac0edfbd681e114c"
+      url "https://github.com/salamaashoush/moonproof/releases/download/v0.3.1/moonproof-x86_64-apple-darwin.tar.xz"
+      sha256 "d7295278f977dc7cbf64635868ce965ed1a02f22b23f13b275dbf822888f5871"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/moonproof/releases/download/v0.3.0/moonproof-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "2d72c96f616eb6893712aaa4271ef29a7c91ea1267b6e9bc8f042995e62bd6ff"
+      url "https://github.com/salamaashoush/moonproof/releases/download/v0.3.1/moonproof-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "0fe1fa6ecc7c02a8c6be9a038e7e77d772daafce897c4193f3d1906f5ac2a320"
     else
-      url "https://github.com/salamaashoush/moonproof/releases/download/v0.3.0/moonproof-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "2805e4bfcf2799539fd2000f928ced882fae31e49d4324883b6c4a4b746f2fb1"
+      url "https://github.com/salamaashoush/moonproof/releases/download/v0.3.1/moonproof-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "2e62dff4cea75fb5568b59d6eac09749dac9efa07e2b84c2fa63e02628de4a27"
     end
   end
 
