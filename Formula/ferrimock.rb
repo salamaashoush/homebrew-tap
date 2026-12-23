@@ -1,26 +1,26 @@
 class Ferrimock < Formula
   desc "High-performance HTTP & GraphQL mocking server and framework in Rust"
   homepage "https://github.com/salamaashoush/ferrimock"
-  version "0.12.0"
+  version "0.13.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.12.0/ferrimock-0.12.0-aarch64-apple-darwin.tar.gz"
-      sha256 "704abf306e341bebdb791cf9d639e99e30ef5857ba3a62c4c6c4650d038b8e7f"
+      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.13.0/ferrimock-0.13.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e7f189fc9621346b6003c93dc96539f21383e5179669db707e7a721ecb988d4d"
     else
-      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.12.0/ferrimock-0.12.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d7b7e1d8cfb4fa1fb62f70b1117a62c1b140010fb71f9e582fbfb6ef5d8fcdd1"
+      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.13.0/ferrimock-0.13.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e5ee845441e5311d6e587f2fa8a25ea9928d5e55e171ff6de62478baba3d42cc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.12.0/ferrimock-0.12.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "60de037093cd0ea9eea14a89d58b2822d19d7811f0753a3d93cccf9b9d51959f"
+      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.13.0/ferrimock-0.13.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "7eaa4c45c9e70e4b1b72309be8d16ab9f0dd320d785d01280e5d0661b0def9b4"
     else
-      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.12.0/ferrimock-0.12.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "27288a6e5d1492d7bdbbb06535187c701fd093382410c33f29ee8625395cec87"
+      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.13.0/ferrimock-0.13.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2481530b90bef3b7c81b5158e3685f8f71485bf55d8c7fd815c084b1bf1ea409"
     end
   end
 
