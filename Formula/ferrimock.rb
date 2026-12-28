@@ -1,26 +1,26 @@
 class Ferrimock < Formula
   desc "High-performance HTTP & GraphQL mocking server and framework in Rust"
   homepage "https://github.com/salamaashoush/ferrimock"
-  version "0.15.0"
+  version "0.15.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.15.0/ferrimock-0.15.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b96111502a574d240fb2a020e88ce520bafbdbdd2194218f9a51e56af941cfe7"
+      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.15.1/ferrimock-0.15.1-aarch64-apple-darwin.tar.gz"
+      sha256 "fb1f0c2d6ec552dc81c3b02d31075feb13a8bb6f507e98ee4d38d90b92922125"
     else
-      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.15.0/ferrimock-0.15.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7b65f84d6dae0060c95af30915d3dbff40c6327a27474419ed849bffcb24b8b0"
+      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.15.1/ferrimock-0.15.1-x86_64-apple-darwin.tar.gz"
+      sha256 "8affd382f5d85d9816b7e529fee72d3b606b3dde354eb67dbb2da2a77287d481"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.15.0/ferrimock-0.15.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "264778182eb9097cbfeb665a188d100000b01d347a83f97a77845aea0347c52c"
+      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.15.1/ferrimock-0.15.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "67be287bbf0d87231c8d49917d0a36eee9a6aef3321690c547bcd74219ff8a1d"
     else
-      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.15.0/ferrimock-0.15.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7ccf5f1d8f49965bef73cc10dff0a664365d5d7b841fc359c25393960131c4da"
+      url "https://github.com/salamaashoush/ferrimock/releases/download/v0.15.1/ferrimock-0.15.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "29e1959df59ee397191c9848fef5a0fff47949ecfaa6fe08745f0db8223d8459"
     end
   end
 
