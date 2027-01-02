@@ -1,26 +1,26 @@
 class Ferrimock < Formula
   desc "High-performance HTTP & GraphQL mocking server and framework in Rust"
   homepage "https://github.com/ferri-land/ferrimock"
-  version "0.16.1"
+  version "0.16.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ferri-land/ferrimock/releases/download/v0.16.1/ferrimock-0.16.1-aarch64-apple-darwin.tar.gz"
-      sha256 "ae40c008349e0ab174e5b285faf91a75e4331b0cdd043540706501646f1e842e"
+      url "https://github.com/ferri-land/ferrimock/releases/download/v0.16.2/ferrimock-0.16.2-aarch64-apple-darwin.tar.gz"
+      sha256 "d63a77483439ba17a914d524c74c401e838ce2998e7dffe6a9359df6aa9a8e8e"
     else
-      url "https://github.com/ferri-land/ferrimock/releases/download/v0.16.1/ferrimock-0.16.1-x86_64-apple-darwin.tar.gz"
-      sha256 "07748270c6b49f3aec0fb13c7a9d0bda4431b1bbf978942420b26c01e6cadbea"
+      url "https://github.com/ferri-land/ferrimock/releases/download/v0.16.2/ferrimock-0.16.2-x86_64-apple-darwin.tar.gz"
+      sha256 "0c64fa0bdcde0604ceeee584755ade258b22d8409429e4592436efa98ff2e3e9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ferri-land/ferrimock/releases/download/v0.16.1/ferrimock-0.16.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e170527d588f7029d8f9bcd2914b341eab4a386c74dd0031e3e655a4365945d1"
+      url "https://github.com/ferri-land/ferrimock/releases/download/v0.16.2/ferrimock-0.16.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "21dbc71fa7067028d6dcb455ac9490e4bc05dedd89d2823afe2a049a3bc85ffb"
     else
-      url "https://github.com/ferri-land/ferrimock/releases/download/v0.16.1/ferrimock-0.16.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "df3bd7bdfd10cc4339014246b4e15081efee59598c9f2d77cba115af1213f586"
+      url "https://github.com/ferri-land/ferrimock/releases/download/v0.16.2/ferrimock-0.16.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1191c4a7970fd9f12678bec972fdfb43d117106a2997655e1b2bb865c4803226"
     end
   end
 
